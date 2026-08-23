@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SAI.OS — Developer Portfolio
 
-## Getting Started
+A high-quality, responsive developer portfolio created for Sai Krishna Teja
+Nerusu, an AI and Full-Stack Developer based in Glasgow, United Kingdom.
 
-First, run the development server:
+The portfolio presents my technical experience, skills and flagship project,
+Ultra Class, through a modern interface with responsive layouts, interactive
+components and GSAP-powered animations.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Portfolio Highlights
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Responsive desktop, tablet and mobile layouts
+- Animated hero section with a custom portrait presentation
+- Professional experience timeline
+- Categorised technical-skills section
+- Recruiter-focused contact section
+- Downloadable CV
+- Custom mobile navigation
+- GSAP entrance and scroll animations
+- Dynamic Open Graph social-preview image
+- Dedicated Ultra Class case-study page
+- SEO and social-sharing metadata
+- Reduced-motion accessibility support
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Featured Project — Ultra Class
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Ultra Class is an AI-powered classroom engagement platform designed to improve
+communication between students and lecturers.
 
-## Learn More
+Core capabilities include:
 
-To learn more about Next.js, take a look at the following resources:
+- Role-based access for administrators, lecturers and students
+- Live classroom sessions
+- Anonymous student questions
+- Question management and pinning
+- Interactive MCQ polls
+- AI question clustering
+- AI session summaries
+- Engagement and sentiment analysis
+- AI-supported teaching recommendations
+- Published summaries for participating students
+- Anonymised evaluation logging and export
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Technology Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Portfolio
 
-## Deploy on Vercel
+- Next.js
+- React
+- TypeScript
+- CSS
+- GSAP
+- ScrollTrigger
+- Next.js Metadata API
+- Open Graph image generation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Ultra Class
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- React
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+- JWT authentication
+- Role-based access control
+- Generative AI integration
+
+## Project Structure
+
+```text
+app
+├── components
+│   ├── Navbar.tsx
+│   ├── PortfolioAnimations.tsx
+│   └── CaseStudyAnimations.tsx
+├── projects
+│   └── ultra-class
+│       └── page.tsx
+├── globals.css
+├── layout.tsx
+├── opengraph-image.tsx
+└── page.tsx
+
+public
+├── images
+│   ├── sai-portrait.png
+│   └── projects
+│       ├── ultra-class-dashboard.png
+│       └── ultra-class
+├── Sai-Krishna-CV.pdf
+└── sai-logo.svg
