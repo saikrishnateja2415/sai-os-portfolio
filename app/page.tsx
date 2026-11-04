@@ -23,11 +23,11 @@ export default function Home() {
               Teja Nerusu
             </h1>
 
-            <h2>AI &amp; Full-Stack Developer</h2>
+            <h2>Software Implementation | Technical Support | <br /> AI Engineering</h2>
 
             <p className="hero-description">
-              I build practical, user-focused applications using artificial
-              intelligence and modern full-stack technologies.
+              I combine software implementation, technical support and AI engineering
+              to deliver practical, user-focused technology solutions.
             </p>
 
             <div className="hero-buttons">
@@ -109,21 +109,23 @@ export default function Home() {
         <div className="about-layout">
           <div className="about-story">
             <p className="about-introduction">
-              I&apos;m Sai Krishna Teja Nerusu, an AI and full-stack developer based
-              in Glasgow, United Kingdom.
+              I&apos;m Sai Krishna Teja Nerusu, a technology professional based
+              in Glasgow, United Kingdom, with an MSc in Advanced Computer
+              Science with Artificial Intelligence from the University of Strathclyde.
             </p>
 
             <p>
-              I enjoy transforming real problems into reliable and accessible
-              software. My experience includes full-stack development, AI-powered
-              applications, technical support, data implementation and customer
-              onboarding.
+              I combine hands-on software development with professional experience
+              in technical support, data implementation, application troubleshooting
+              and customer onboarding. At SchoolKnot, I supported platform
+              implementation for more than 40 schools and helped users adopt
+              new systems.
             </p>
 
             <p>
-              While completing my MSc at the University of Strathclyde, I designed
-              and developed Ultra Class—an AI-powered classroom engagement platform
-              created to improve communication between students and lecturers.
+              During my MSc, I designed and developed Ultra Class, an AI-powered
+              classroom engagement platform that combines real-time questions,
+              interactive quizzes, engagement analytics and AI-driven insights.
             </p>
 
             <a className="about-link" href="#experience">
@@ -147,10 +149,11 @@ export default function Home() {
             <article className="about-card">
               <span className="about-card-number">02</span>
               <div>
-                <h3>Full-Stack Development</h3>
+                <h3>Software Implementation</h3>
                 <p>
-                  Developing responsive applications using React, Node.js, Express,
-                  MongoDB and modern web technologies.
+                  Supporting software deployment, data implementation,
+                  platform configuration and customer onboarding,
+                  with hands-on experience supporting over 40 schools.
                 </p>
               </div>
             </article>
@@ -160,8 +163,9 @@ export default function Home() {
               <div>
                 <h3>Technical Support</h3>
                 <p>
-                  Troubleshooting technical issues, supporting users and translating
-                  complex problems into clear solutions.
+                  Providing technical troubleshooting, application support,
+                  user training and customer onboarding, with experience resolving
+                  issues and supporting software adoption.
                 </p>
               </div>
             </article>
@@ -181,7 +185,7 @@ export default function Home() {
 
           <div>
             <span>Current focus</span>
-            <strong>AI and Full-Stack Engineering</strong>
+            <strong>Software Implementation | Technical Support | AI Engineering</strong>
           </div>
         </div>
       </section>
@@ -309,6 +313,7 @@ export default function Home() {
 
                   <h3>Technical Support Engineer</h3>
                   <h4>SchoolKnot</h4>
+                  <p>Promoted from Data Implementation Engineer</p>
                 </div>
 
                 <span className="experience-location">India</span>
@@ -463,6 +468,7 @@ export default function Home() {
               <span>Express.js</span>
               <span>REST APIs</span>
               <span>MongoDB</span>
+              <span>SQL</span>
               <span>Authentication</span>
               <span>Role-Based Access</span>
             </div>
@@ -484,6 +490,7 @@ export default function Home() {
               <span>Prompt Engineering</span>
               <span>AI Integration</span>
               <span>Data Analysis</span>
+              <span>Microsoft Excel</span>
               <span>Evaluation Logging</span>
             </div>
           </article>
@@ -545,6 +552,9 @@ export default function Home() {
               <span>User Training</span>
               <span>Documentation</span>
               <span>Incident Resolution</span>
+              <span>Software Implementation</span>
+              <span>SaaS Support</span>
+              <span>Customer Onboarding</span>
             </div>
           </article>
         </div>
@@ -566,9 +576,11 @@ export default function Home() {
             </h2>
 
             <p>
-              I&apos;m currently open to AI, full-stack development and technical
-              engineering opportunities. If you think my experience could contribute
-              to your team, I&apos;d be happy to have a conversation.
+              I&apos;m currently seeking opportunities across the UK in Software
+              Implementation, Technical Support, Data Analytics and AI Engineering.
+              With hands-on experience in software deployment, customer onboarding
+              and application support, I&apos;m eager to contribute to a team where
+              I can solve real-world technical challenges.
             </p>
 
             <a
@@ -669,7 +681,7 @@ export default function Home() {
 
           <span>
             <strong>SAI.OS</strong>
-            <small>AI &amp; Full-Stack Developer</small>
+            <small>Software Implementation | Technical Support | AI Engineering</small>
           </span>
         </a>
 
